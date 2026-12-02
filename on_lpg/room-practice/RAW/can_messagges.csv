@@ -1,0 +1,8 @@
+id,nome,canId,lunghezza,frequenza
+MSG01,Engine Data,0x100,8,10
+MSG02,Vehicle Speed,0x180,8,20
+MSG03,Wheel Speed FL,0x220,8,20
+MSG04,Brake Status,0x280,8,50
+MSG05,Transmission Data,0x300,8,10
+MSG06,Door Status,0x410,8,5
+MSG07,Coolant Info,0x120,8,2

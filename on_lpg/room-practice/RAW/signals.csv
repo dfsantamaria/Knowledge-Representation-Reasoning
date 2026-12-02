@@ -1,0 +1,9 @@
+id,nome,descrizione,unitaMisura,valoreMin,valoreMax
+SIG01,Engine Speed,Velocità di rotazione del motore,rpm,0,8000
+SIG02,Vehicle Speed,Velocità longitudinale del veicolo,km/h,0,250
+SIG03,Coolant Temperature,Temperatura del liquido refrigerante,°C,-40,150
+SIG04,Wheel Speed FL,Velocità ruota anteriore sinistra,km/h,0,250
+SIG05,Brake Pedal State,Stato di attivazione del pedale freno,boolean,0,1
+SIG06,Gear,Marcia attualmente inserita,enum,0,6
+SIG07,Door Driver Status,Stato della portiera conducente,boolean,0,1
+SIG08,Engine Torque,Coppia erogata dal motore,Nm,0,500

@@ -1,0 +1,4 @@
+id,nome,bitrate,descrizione
+CAN01,Powertrain CAN,500000,Rete per motore e trasmissione
+CAN02,Chassis CAN,500000,Rete per frenata e dinamica veicolo
+CAN03,Body CAN,125000,Rete per dispositivi della carrozzeria

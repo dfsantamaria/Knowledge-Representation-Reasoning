@@ -1,0 +1,6 @@
+id,nome,funzione,tipologia,produttore,versioneHW
+ECU01,Engine Control Unit,Gestione motore,Powertrain,Bosch,1.0
+ECU02,ABS Control Unit,Gestione sistema frenante,Safety,Continental,2.1
+ECU03,Transmission Control Unit,Gestione cambio,Powertrain,Bosch,1.5
+ECU04,Body Control Module,Gestione dispositivi carrozzeria,Body,Valeo,1.2
+ECU05,Gateway,Instradamento comunicazioni tra reti,Gateway,Continental,3.0
