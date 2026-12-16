@@ -1,0 +1,21 @@
+company_id,name,country
+TM-001,TechMotion,US
+CO-101,Apex Assembly,DE
+CO-102,Nova Devices,JP
+CO-103,VoltCore,KR
+CO-201,SiliconForge,TW
+CO-202,MicroFab,KR
+CO-203,CopperWorks,CN
+CO-204,GlassTech,CN
+CO-205,OptiGlass,DE
+CO-206,ChemPure China,CN
+CO-207,ChemPure Europe,DE
+CO-208,RareEarth Materials,CN
+CO-209,WaferChem,JP
+CO-210,CellMaterials,KR
+CO-211,BatteryChem,CN
+CO-212,PCB Systems,TW
+CO-213,ConnectorWorks,JP
+CO-214,PackRight,DE
+CO-215,TestLab,KR
+CO-216,AltAssembly,US
